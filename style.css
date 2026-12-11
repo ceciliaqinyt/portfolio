@@ -213,3 +213,8 @@
 .index:not(.analytics-index) .section {
   padding: clamp(27px, 3.5vw, 55px) 0;
 }
+
+/* Restore spacing above the first section */
+.index:not(.analytics-index) .section:first-of-type {
+  padding-top: clamp(54px, 7vw, 110px);
+}
