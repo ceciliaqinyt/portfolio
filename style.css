@@ -45,7 +45,7 @@
 .hero .hero-copy{position:absolute;top:52.5%;left:0;max-width:none;margin:0;font-size:1.43cqw}
 .hero .hero-copy strong{font-size:.9cqw;letter-spacing:.04em;margin-top:16px}
 .hero .hero-visual{position:absolute;inset:0;width:100%;height:100%;margin:0}
-.hero .hero-visual>a{position:absolute;inset:0;display:block}
+.hero .hero-visual>.hero-art{position:absolute;inset:0;display:block}
 .hero .hero-visual img{position:absolute;width:auto;height:auto;object-fit:contain;background:transparent;filter:none;transition:none}
 .hero .hero-visual .home-acne{width:51.7%;left:34.9%;top:-2.2%;right:auto;bottom:auto;z-index:2}
 .hero .hero-visual .home-muse{width:36.5%;left:65.75%;top:10%;right:auto;bottom:auto;z-index:4}
@@ -176,7 +176,7 @@
 
 /* Home section headings and original research cover artwork. */
 .home-page .section-header,.home-page .contact-strip{display:flex;justify-content:flex-start;align-items:baseline;gap:clamp(16px,2.5vw,36px);flex-wrap:wrap}
-.home-page .section-header a,.home-page .contact-strip a{margin-top:0;white-space:nowrap}
+.home-page .section-header a,.home-page .contact-strip a{margin-top:0;white-space:nowrap;font-size:clamp(15px,1.45vw,18px);position:relative;top:-6px}
 .home-page .home-research-grid .work-img.short{height:auto;aspect-ratio:816/1056;background:#fff}
 .home-page .home-research-grid .work-img.short img{display:block;width:100%;height:100%;object-fit:contain}
 @media(max-width:620px){
