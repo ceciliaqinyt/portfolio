@@ -208,3 +208,8 @@
 .home-page .contact-strip {
   padding: 32px 0;
 }
+
+/* Reduce marketing page section spacing */
+.index:not(.analytics-index) .section {
+  padding: clamp(27px, 3.5vw, 55px) 0;
+}
