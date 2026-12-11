@@ -175,7 +175,7 @@
 }
 
 /* Home section headings and original research cover artwork. */
-.home-page .section-header,.home-page .contact-strip{display:flex;justify-content:flex-start;align-items:baseline;gap:clamp(16px,2.5vw,36px);flex-wrap:wrap}
+.home-page .section-header,.home-page .contact-strip{display:flex;justify-content:flex-start;align-items:baseline;gap:clamp(16px,2.5vw,72px);flex-wrap:wrap}
 .home-page .section-header a,.home-page .contact-strip a{margin-top:0;white-space:nowrap;font-size:clamp(15px,1.45vw,18px);position:relative;top:-6px}
 .home-page .home-research-grid .work-img.short{height:auto;aspect-ratio:816/1056;background:#fff}
 .home-page .home-research-grid .work-img.short img{display:block;width:100%;height:100%;object-fit:contain}
